@@ -11,7 +11,7 @@ canvas{display:block;touch-action:none}
 button,select,input{font:inherit;color:inherit}
 button{cursor:pointer;border:1px solid #c5ccd6;background:#fff;border-radius:12px;min-height:48px;padding:8px 14px}
 button.on{background:#0880c0;border-color:#0880c0;color:#fff}
-/* 封面:淺藍白底配 MoBIM 商標的亮藍、深藍 */
+/* 封面:淺藍白底配 CYBIM 商標的亮藍、深藍 */
 #home{position:fixed;inset:0;z-index:30;background:radial-gradient(130% 90px at 50% 100%,#dcedf9 70%,transparent 71%) #f6fafd;color:#101828;display:flex;flex-direction:column;align-items:center;overflow:auto;padding:24px 20px}
 #home .in{width:100%;max-width:420px;margin:auto 0;display:flex;flex-direction:column;gap:14px}
 #home .logo{display:block;width:min(310px,86%);height:auto;margin:0 auto}
@@ -113,7 +113,7 @@ button.pg.open{background:#eaf1fc;border-color:#1d66d6}.pgBody{display:none;padd
 
 <div id="top"><button id="bHome">首頁</button><div id="where">整體</div></div>
 <div id="bar">
-<button data-m="all">整體</button><button data-m="walk">走路</button><button data-m="sec">剖面</button><button id="bBox">剖面框</button><button id="bMeas">測量</button><button data-p="pPoi">重點</button><button data-p="pLayer">圖層</button><button data-p="pPrint">出圖</button>
+<button data-m="all">整體</button><button data-m="sec">剖面</button><button id="bBox">剖面框</button><button id="bMeas">測量</button><button data-p="pPoi">重點</button><button data-p="pLayer">圖層</button><button data-p="pPrint">出圖</button>
 </div>
 
 <div class="sheet" id="pPrint"><button class="x">關閉</button><h3>出 PDF 圖(目前視角)</h3>
@@ -149,8 +149,8 @@ button.pg.open{background:#eaf1fc;border-color:#1d66d6}.pgBody{display:none;padd
 <tr><td>整體</td><td>一指拖曳旋轉;兩指開合朝手指位置縮放、一起拖曳平移。電腦:左鍵旋轉、右鍵或中鍵平移、滾輪朝游標縮放。</td></tr>
 <tr><td>拖小人</td><td>整體或平面畫面右下角的小人,按住拖到樓板、地面上放開就進第一人稱。</td></tr>
 <tr><td>旋轉中心</td><td>點一下元件,就繞著點到的位置轉(綠點);點空白處或按上方「旋轉中心 ✕」取消。沒有點選時,繞畫面中央看到的位置轉。</td></tr>
-<tr><td>走路(手機)</td><td>左手拇指在左下方推搖桿移動,推越遠走越快;右手拖畫面轉頭看;「回頭」轉 180 度,「快走」加速,「跳」跳上矮台。</td></tr>
-<tr><td>走路(電腦)</td><td>W 前、S 後、A 左、D 右(方向鍵也可以);按住 Shift 快走;空白鍵跳;滑鼠按住拖曳看四周,或用 Q、E 轉向。</td></tr>
+<tr><td>走路(手機)</td><td>先把右下角的小人拖到模型上放開,進入第一人稱。左手拇指在左下方推搖桿移動,推越遠走越快;右手拖畫面轉頭看;「回頭」轉 180 度,「快走」加速,「跳」跳上矮台。</td></tr>
+<tr><td>走路(電腦)</td><td>先把小人拖到模型上放開。W 前、S 後、A 左、D 右(方向鍵也可以);按住 Shift 快走;空白鍵跳;滑鼠按住拖曳看四周,或用 Q、E 轉向。</td></tr>
 <tr><td>改顏色</td><td>按「圖層」,點該圖層的色塊挑顏色;「顏色全部還原」回預設。只改這支手機或電腦看到的。</td></tr>
 <tr><td>隱藏元件</td><td>點元件後按「隱藏這個元件」(電腦也可按 H)。門可以直接走過去;被牆或家具擋住時,把它隱藏就能走過去。右上角可「復原」或「全部顯示」。</td></tr>
 <tr><td>換樓層</td><td>走路或剖面時,點左上角名稱(或再按一次下方按鈕)開面板選樓層。</td></tr>
